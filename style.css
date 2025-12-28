@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+
+  .navbar {
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+  }
+  
+  .navbar nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+  }
+  
+  .btn {
+    background: white;
+    color: black;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+  }
+  
+ 
+  .hero {
+    background: #d9f98b;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 40px;
+    gap: 40px;
+    min-height: 89.5vh;
+  }
+  
+  .hero-text {
+    max-width: 500px;
+  }
+  
+  .hero-text h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+  }
+  
+  .hero-text p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+  }
+  
+
+  .subscribe {
+    display: flex;
+  }
+  
+  .subscribe input {
+    padding: 10px;
+    border: none;
+    width: 200px;
+  }
+  
+  .subscribe button {
+    background: black;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+  }
+  
+
+  .hero-image img {
+    max-width: 350px;
+    width: 100%;
+    border-radius: 6px;
+  }
+  
+
+  @media (max-width: 768px) {
+    .hero {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .subscribe {
+      justify-content: center;
+    }
+  
+    .navbar nav {
+      display: none;
+    }
+  }
+  
